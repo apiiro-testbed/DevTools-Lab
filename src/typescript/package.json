@@ -39,5 +39,8 @@
     "@types/jsonwebtoken": "^9.0.5",
     "@types/cors": "^2.8.17",
     "ts-node": "^10.9.2"
+  },
+  "overrides": {
+    "protobufjs": "^7.5.5"
   }
 }
